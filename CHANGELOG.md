@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/compliance-framework/plugin-aws-apigateway/compare/v0.1.3...v0.1.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#40](https://github.com/compliance-framework/plugin-aws-apigateway/issues/40)) ([141249d](https://github.com/compliance-framework/plugin-aws-apigateway/commit/141249df4462a88a53ce0ff07964305f8fa61bb7))
+
 ## [0.1.3](https://github.com/compliance-framework/plugin-aws-apigateway/compare/v0.1.2...v0.1.3) (2026-12-02)
 
 
