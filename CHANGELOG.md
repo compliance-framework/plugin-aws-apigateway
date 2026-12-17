@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.4](https://github.com/compliance-framework/plugin-aws-apigateway/compare/v0.1.3...v0.1.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#40](https://github.com/compliance-framework/plugin-aws-apigateway/issues/40)) ([141249d](https://github.com/compliance-framework/plugin-aws-apigateway/commit/141249df4462a88a53ce0ff07964305f8fa61bb7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#42](https://github.com/compliance-framework/plugin-aws-apigateway/issues/42)) ([fcad723](https://github.com/compliance-framework/plugin-aws-apigateway/commit/fcad7231e6ae7e91334fae2d618279a749c8fca8))
+* **deps:** update aws-sdk-go-v2 monorepo ([#45](https://github.com/compliance-framework/plugin-aws-apigateway/issues/45)) ([9ac42b6](https://github.com/compliance-framework/plugin-aws-apigateway/commit/9ac42b60c21451dc5ddd8ba5403bf1d40163f345))
+* **deps:** update aws-sdk-go-v2 monorepo ([#46](https://github.com/compliance-framework/plugin-aws-apigateway/issues/46)) ([0495a4c](https://github.com/compliance-framework/plugin-aws-apigateway/commit/0495a4c161f16452d25a2a82256b0dc567bdd835))
+* **deps:** update aws-sdk-go-v2 monorepo ([#47](https://github.com/compliance-framework/plugin-aws-apigateway/issues/47)) ([6aa265b](https://github.com/compliance-framework/plugin-aws-apigateway/commit/6aa265b5748543ef1bd2d18493676e86b43a5eff))
+* **deps:** update aws-sdk-go-v2 monorepo ([#48](https://github.com/compliance-framework/plugin-aws-apigateway/issues/48)) ([28d11f6](https://github.com/compliance-framework/plugin-aws-apigateway/commit/28d11f6bea4a246d8129d5f4889d436e350f3dc4))
+* **deps:** update security fixes (gomod) [security] ([#44](https://github.com/compliance-framework/plugin-aws-apigateway/issues/44)) ([8283375](https://github.com/compliance-framework/plugin-aws-apigateway/commit/8283375bc261477f496f60704e6d14b4c92a0111))
+
 ## [0.1.3](https://github.com/compliance-framework/plugin-aws-apigateway/compare/v0.1.2...v0.1.3) (2026-12-02)
 
 
